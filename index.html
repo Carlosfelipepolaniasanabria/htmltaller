@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Página Principal</h1>
+
+        <div class="button-container">
+            <button class="btn" onclick="cargarPagina('pagina2.html')">
+                Botón 1 - Perfil de Usuario
+            </button>
+
+            <button class="btn" onclick="cargarPagina('pagina3.html')">
+                Botón 2 - Calculadora
+            </button>
+        </div>
+
+        <div class="gif-box">
+            <img class="gif-principal" src="./img/Gabimaru.gif" alt="Gif principal">
+        </div>
+
+        <div class="iframe-container">
+            <iframe id="miIframe" src="pagina2.html" title="Contenido del taller"></iframe>
+        </div>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>
